@@ -1,0 +1,216 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F5E6DA;
+            color: #4B382F;
+            margin: 0;
+        }
+
+        header, footer {
+            background-color: #A68B78;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #E8D5C4;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 15px;
+            color: #4B382F;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #8B5E4B;
+            text-decoration: underline;
+        }
+
+        main {
+            margin: 25px;
+        }
+
+        section {
+            background-color: #FFF9F4;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #8B6F5C;
+        }
+
+        img {
+            width: 350px;
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            margin-bottom: 5px;
+        }
+
+        input, select, textarea {
+            padding: 10px;
+            width: 90%;
+            max-width: 400px;
+            border: 1px solid #C9B5A5;
+            border-radius: 5px;
+            background-color: white;
+        }
+
+        a:focus, input:focus, select:focus,
+        textarea:focus, button:focus {
+            outline: 3px solid #A68B78;
+        }
+
+        button {
+            background-color: #A68B78;
+            color: white;
+            padding: 10px 18px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #795C4B;
+        }
+
+        .skip {
+            position: absolute;
+            left: -1000px;
+        }
+
+        .skip:focus {
+            position: static;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            main {
+                margin: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="#content" class="skip">Skip to main content</a>
+
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Learn, Connect and Grow Together</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#notices">Notices</a>
+        <a href="#register">Registration</a>
+    </nav>
+
+    <main id="content">
+
+        <section id="home">
+            <h2>Welcome to Our College!</h2>
+
+            <img src="CU.jpg"
+                 alt="Illustration of a college campus"
+                 width="350">
+
+            <p>Our college provides quality education and
+            opportunities for students to develop their skills.</p>
+        </section>
+
+        <section id="courses">
+            <h2>Available Courses</h2>
+
+            <h3>Computer Science Engineering</h3>
+            <p>Learn programming, web development and databases.</p>
+
+            <h3>Information Technology</h3>
+            <p>Learn software development and networking.</p>
+        </section>
+
+        <section id="notices">
+            <h2>Student Notices</h2>
+
+            <ul>
+                <li>Check your class timetable.</li>
+                <li>Submit assignments on time.</li>
+                <li>Register for college events.</li>
+            </ul>
+        </section>
+
+        <section id="support">
+            <h2>Student Support</h2>
+            <p>Contact the college office for assistance.</p>
+
+            <a href="mailto:studenthelp@example.com">
+                Email Student Support
+            </a>
+        </section>
+
+        <section id="register">
+            <h2>Student Registration</h2>
+            <p>Fields marked * are required.</p>
+
+            <form>
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name"
+                       autocomplete="name" required>
+
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email"
+                       autocomplete="email" required>
+
+                <label for="course">Select Course *</label>
+                <select id="course" name="course" required>
+                    <option value="">Choose a course</option>
+                    <option value="cse">Computer Science Engineering</option>
+                    <option value="it">Information Technology</option>
+                </select>
+
+                <label for="message">Message or Query</label>
+                <textarea id="message" name="message"
+                          rows="4"></textarea>
+
+                <br>
+                <button type="submit">Submit Registration</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>College Student Portal | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

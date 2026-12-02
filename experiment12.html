@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+
+    <style>
+
+        /* Element Selector */
+        body {
+            background-color: #F5E6DA;
+            color: #4B382F;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background-color: #A68B78;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* ID Selector */
+        #profile {
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Class Selector */
+        .card {
+            background-color: #FFF9F4;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+            border: 1px solid #D8C4B5;
+        }
+
+        /* Element Selector */
+        h2 {
+            color: #795548;
+        }
+
+        /* Combined Selector */
+        .card p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            padding: 10px;
+            border: 1px solid #A68B78;
+            border-radius: 5px;
+        }
+
+        /* Class Selector */
+        .skill {
+            display: inline-block;
+            background-color: #E8D5C4;
+            padding: 10px 15px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+
+        /* Specificity */
+        p {
+            color: #795548;
+        }
+
+        .highlight {
+            color: #A47770;
+        }
+
+        #special {
+            color: #6D493B;
+        }
+
+        /* Inheritance */
+        footer {
+            background-color: #A68B78;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        button {
+            background-color: #A68B78;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #795548;
+        }
+
+        nav {
+            background-color: #E8D5C4;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: #4B382F;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>STUDENT PROFILE</h1>
+        <p>Welcome to My Personal Webpage</p>
+    </header>
+
+    <nav>
+        <a href="#profile">Home</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ID Selector -->
+    <section id="profile">
+
+        <h2>About Me</h2>
+
+        <img src="🌧🤧🫶🏼🫧🌊.jpg"
+             alt="Student profile picture"
+             width="150" height="150"
+             style="border-radius: 50%;">
+
+        <h2>Laisha Batra</h2>
+
+        <p id="special">
+            BTech Computer Science Engineering Student
+        </p>
+
+        <p>
+            Hello! I am a first-year student who enjoys
+            learning programming, technology and web development.
+            I am always interested in learning new things
+            and improving my skills.
+        </p>
+
+    </section>
+
+    <!-- Class Selector -->
+    <section class="card" id="education">
+
+        <h2>Education</h2>
+
+        <p class="highlight">
+            Bachelor of Technology (BTech)
+        </p>
+
+        <p>Computer Science Engineering</p>
+
+        <p>First Semester Student</p>
+
+    </section>
+
+    <section class="card" id="skills">
+
+        <h2>My Skills</h2>
+
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">C Programming</span>
+        <span class="skill">Problem Solving</span>
+
+    </section>
+
+    <section class="card">
+
+        <h2>My Interests</h2>
+
+        <ul>
+            <li>Web Development</li>
+            <li>Learning New Technologies</li>
+            <li>Programming</li>
+            <li>Creative Projects</li>
+        </ul>
+
+    </section>
+
+    <section class="card" id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form>
+
+            <p>Enter your name:</p>
+            <input type="text" placeholder="Your Name">
+
+            <p>Enter your email:</p>
+            <input type="email" placeholder="Your Email">
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Student Profile | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

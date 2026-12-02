@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>College Registration Form</title>
+
+    <style>
+        body {
+            background-color: #EADBD4;
+            font-family: Arial;
+            color: #59443D;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #916B63;
+        }
+
+        form {
+            background-color: #FFF8F3;
+            width: 85%;
+            margin: auto;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #A47770;
+        }
+
+        input, select, textarea {
+            padding: 8px;
+            margin: 7px;
+            border: 1px solid #CDB5AA;
+            border-radius: 5px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"],
+        input[type="date"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 70%;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            accent-color: #A47770;
+        }
+
+        input[type="submit"], input[type="reset"] {
+            background-color: #A47770;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>College Student Registration</h1>
+    <p align="center">Please fill in your details below.</p>
+
+    <form>
+
+        <h2>Personal Details</h2>
+
+        Name:
+        <br>
+        <input type="text" name="name" placeholder="Enter your name" required>
+        <br>
+
+        Email:
+        <br>
+        <input type="email" name="email" placeholder="Enter your email" required>
+        <br>
+
+        Password:
+        <br>
+        <input type="password" name="password" minlength="8" required>
+        <br>
+
+        Phone Number:
+        <br>
+        <input type="tel" name="phone" pattern="[0-9]{10}" placeholder="10 digit number" required>
+        <br>
+
+        Date of Birth:
+        <br>
+        <input type="date" name="dob" required>
+        <br><br>
+
+        Gender:
+        <br>
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female"> Female
+        <br><br>
+
+        <h2>Course Details</h2>
+
+        Course:
+        <br>
+        <select name="course" required>
+            <option value="">Select a course</option>
+            <option>Computer Science</option>
+            <option>Engineering</option>
+            <option>Business</option>
+            <option>Arts</option>
+        </select>
+        <br>
+
+        Year of Study:
+        <br>
+        <input type="number" name="year" min="1" max="4" required>
+        <br><br>
+
+        Hobbies:
+        <br>
+        <input type="checkbox" name="hobby" value="sports"> Sports
+        <input type="checkbox" name="hobby" value="music"> Music
+        <input type="checkbox" name="hobby" value="reading"> Reading
+        <br><br>
+
+        Address:
+        <br>
+        <textarea name="address" rows="4" placeholder="Enter your address"></textarea>
+        <br><br>
+
+        <input type="checkbox" required>
+        I confirm that the details are correct.
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>

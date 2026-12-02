@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 11 - CSS Styling</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: #F5E6DA;
+            font-family: Arial, sans-serif;
+            color: #4B382F;
+            margin: 20px;
+        }
+
+        header {
+            background-color: #E8D5C4;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #795548;
+            text-decoration: underline;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .box {
+            background-color: #FFF9F4;
+            padding: 20px;
+            margin: 20px 0;
+            border: 1px solid #C9B5A5;
+            border-radius: 8px;
+        }
+
+        ul {
+            line-height: 2;
+        }
+
+        a {
+            color: #8B5E4B;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 style="color: #795548; font-size: 32px;">
+            Welcome to CSS
+        </h1>
+
+        <p>Learn how CSS makes webpages attractive!</p>
+    </header>
+
+    <div class="box">
+        <h2>Introduction to CSS</h2>
+
+        <p>
+            CSS stands for Cascading Style Sheets.
+            It is used to design and style HTML webpages.
+            It controls colours, fonts, spacing and layout.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Types of CSS</h2>
+
+        <h3>1. Inline CSS</h3>
+        <p style="color: #A47770; font-weight: bold;">
+            Inline CSS is written inside the style attribute
+            of an HTML element.
+        </p>
+
+        <h3>2. Internal CSS</h3>
+        <p>
+            Internal CSS is written inside the style tag
+            in the head section of HTML.
+        </p>
+
+        <h3>3. External CSS</h3>
+        <p>
+            External CSS is written in a separate CSS file
+            and connected using the link tag.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>CSS Properties</h2>
+
+        <p><b>Text Colour:</b> CSS can change the colour of text.</p>
+
+        <p style="color: #A47770;">
+            This paragraph has a different text colour.
+        </p>
+
+        <p><b>Font Size:</b> CSS can increase or decrease text size.</p>
+
+        <p style="font-size: 22px;">
+            This text has a font size of 22px.
+        </p>
+
+        <p><b>Text Alignment:</b> CSS can align text.</p>
+
+        <p style="text-align: center;">
+            This text is centre aligned.
+        </p>
+
+        <p><b>Text Decoration:</b> CSS can underline text.</p>
+
+        <p style="text-decoration: underline;">
+            This text is underlined.
+        </p>
+
+        <p><b>Text Transformation:</b> CSS can change letter case.</p>
+
+        <p style="text-transform: uppercase;">
+            This text is in uppercase.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Units in CSS</h2>
+
+        <ul>
+            <li>px - Pixels</li>
+            <li>% - Percentage</li>
+            <li>em - Relative to parent font size</li>
+            <li>rem - Relative to root font size</li>
+        </ul>
+    </div>
+
+    <div class="box">
+        <h2>Typography</h2>
+
+        <p style="font-family: Georgia, serif;">
+            This text uses Georgia font.
+        </p>
+
+        <p style="font-weight: bold;">
+            This text is bold.
+        </p>
+
+        <p style="font-style: italic;">
+            This text is italic.
+        </p>
+
+        <p style="letter-spacing: 2px;">
+            This text has letter spacing.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Useful CSS Links</h2>
+
+        <p>
+            Learn more about web development:
+            <a href="https://www.w3schools.com/css/">
+                Learn CSS Here
+            </a>
+        </p>
+    </div>
+
+    <footer>
+        <p class="footer">Experiment 11 - Introduction to CSS</p>
+    </footer>
+
+</body>
+</html>
